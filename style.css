@@ -1,0 +1,119 @@
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: #fff;
+  background-color: #101010;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(45deg, #ff0066, #00ccff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  color: white;
+  text-shadow: 4px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.hero p {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 15px 40px;
+  background: #fff;
+  color: #101010;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 50px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.cta-btn:hover {
+  transform: translateY(-5px);
+  background-color: #ff0066;
+  color: #fff;
+}
+
+/* Feature Cards */
+#features {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.feature-card {
+  background: #212121;
+  padding: 40px;
+  border-radius: 15px;
+  width: 25%;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 60px rgba(0, 0, 0, 0.3);
+}
+
+.feature-card h2 {
+  font-size: 2rem;
+  color: #ff0066;
+  margin-bottom: 20px;
+}
+
+.feature-card p {
+  font-size: 1.2rem;
+  color: #ccc;
+}
+
+.feature-box {
+  width: 80px;
+  height: 80px;
+  background-color: #00ccff;
+  margin-top: 20px;
+  border-radius: 50%;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.feature-card:hover .feature-box {
+  transform: rotate(360deg);
+  background-color: #ff0066;
+}
+
+/* Footer */
+footer {
+  background-color: #101010;
+  color: #ccc;
+  text-align: center;
+  padding: 20px 0;
+}
+
+footer p {
+  font-size: 1rem;
+}
